@@ -4,7 +4,7 @@
 
 [![Python Check](https://github.com/zyqelith/minecraft-afk-bot/actions/workflows/python-check.yml/badge.svg)](https://github.com/zyqelith/minecraft-afk-bot/actions/workflows/python-check.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Python 3.9+](https://img.shields.io/badge/python-3.9+-blue.svg)](https://www.python.org/downloads/)
+[![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
 [![Zero Dependencies](https://img.shields.io/badge/dependencies-zero-brightgreen.svg)](https://github.com/zyqelith/minecraft-afk-bot)
 [![GitHub stars](https://img.shields.io/github/stars/zyqelith/minecraft-afk-bot?style=social)](https://github.com/zyqelith/minecraft-afk-bot/stargazers)
 [![GitHub issues](https://img.shields.io/github/issues/zyqelith/minecraft-afk-bot)](https://github.com/zyqelith/minecraft-afk-bot/issues)
@@ -104,7 +104,7 @@ Minecraft AFK Bot is a minimalist solution for keeping your account online on of
 
 | Requirement | Details |
 |-------------|---------|
-| **Python** | 3.9 or higher (tested on 3.9, 3.10, 3.11, 3.12, 3.13) |
+| **Python** | 3.10 or higher (tested on 3.10, 3.11, 3.12, 3.13) |
 | **Server** | Offline-mode Minecraft server (`online-mode=false`) |
 | **OS** | Windows, Linux, macOS — anywhere Python runs |
 | **Network** | Outbound TCP access to server port |
