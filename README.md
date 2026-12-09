@@ -1,6 +1,8 @@
 <div align="center">
 
-# 🎮 Minecraft AFK Bot
+<img src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/python.svg" width="48" height="48" alt="Python">
+
+# Minecraft AFK Bot
 
 [![Python Check](https://github.com/zyqelith/minecraft-afk-bot/actions/workflows/python-check.yml/badge.svg)](https://github.com/zyqelith/minecraft-afk-bot/actions/workflows/python-check.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
@@ -14,93 +16,131 @@
 
 Built with raw socket programming — no external libraries, no pip install, just pure Python.
 
-[Features](#-features) • [Quick Start](#-quick-start) • [Documentation](#-documentation) • [Configuration](#%EF%B8%8F-configuration) • [FAQ](docs/FAQ.md) • [Contributing](CONTRIBUTING.md)
+[Features](#features) • [Quick Start](#quick-start) • [Documentation](#documentation) • [Configuration](#configuration) • [FAQ](docs/FAQ.md) • [Contributing](CONTRIBUTING.md)
 
 </div>
 
 ---
 
-## 📖 Table of Contents
+## Table of Contents
 
-- [Overview](#-overview)
-- [Features](#-features)
-- [Requirements](#-requirements)
-- [Quick Start](#-quick-start)
-- [Configuration](#%EF%B8%8F-configuration)
-- [Supported Versions](#-supported-versions)
-- [How It Works](#-how-it-works)
-- [Documentation](#-documentation)
-- [Logging](#-logging)
-- [Running as a Service](#-running-as-a-service)
-- [Troubleshooting](#-troubleshooting)
-- [FAQ](#-faq)
-- [Contributing](#-contributing)
-- [Security](#-security)
-- [Disclaimer](#-disclaimer)
-- [License](#-license)
+- [Overview](#overview)
+- [Features](#features)
+- [Requirements](#requirements)
+- [Quick Start](#quick-start)
+- [Configuration](#configuration)
+- [Supported Versions](#supported-versions)
+- [How It Works](#how-it-works)
+- [Documentation](#documentation)
+- [Logging](#logging)
+- [Running as a Service](#running-as-a-service)
+- [Troubleshooting](#troubleshooting)
+- [FAQ](#faq)
+- [Contributing](#contributing)
+- [Security](#security)
+- [Disclaimer](#disclaimer)
+- [License](#license)
 
 ---
 
-## 🌟 Overview
+## Overview
 
 Minecraft AFK Bot is a minimalist solution for keeping your account online on offline-mode Minecraft servers. Whether you need to keep a chunk loaded, maintain your position on a server, or simply stay connected, this bot handles it automatically.
 
 **Why this bot?**
 
-- 🪶 **Lightweight** — Single file, ~800 lines, no bloat
-- 📦 **Zero dependencies** — Uses only Python standard library
-- 🔄 **Self-healing** — Auto-reconnects, auto-respawns, handles setbacks
-- 🎯 **Smart** — Adaptive chunk acknowledgment, setback loop detection
-- 📝 **Well-documented** — Comprehensive guides and inline comments
+<table>
+<tr>
+<td width="50%">
+
+**Lightweight**
+Single file, ~800 lines, no bloat
+
+</td>
+<td width="50%">
+
+**Zero Dependencies**
+Uses only Python standard library
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+**Self-Healing**
+Auto-reconnects, auto-respawns, handles setbacks
+
+</td>
+<td width="50%">
+
+**Smart**
+Adaptive chunk acknowledgment, setback loop detection
+
+</td>
+</tr>
+</table>
 
 ---
 
-## ✨ Features
+## Features
 
 ### Core Features
 
 | Feature | Description |
 |---------|-------------|
-| 🔌 **Zero Dependencies** | Pure Python 3 standard library — no `pip install` needed |
-| 🌐 **Multi-Version Support** | Supports 1.21.11, 26.1, 26.2, 26.3 protocols |
-| 🔄 **Auto-Reconnect** | Exponential backoff with configurable base delay |
-| 🏃 **AFK Actions** | Random jumping and looking around to prevent kicks |
-| 🔐 **Auto-Login** | Automatically sends `/login` command after spawning |
-| 💀 **Auto-Respawn** | Detects death and respawns automatically |
+| **Zero Dependencies** | Pure Python 3 standard library — no `pip install` needed |
+| **Multi-Version Support** | Supports 1.21.11, 26.1, 26.2, 26.3 protocols |
+| **Auto-Reconnect** | Exponential backoff with configurable base delay |
+| **AFK Actions** | Random jumping and looking around to prevent kicks |
+| **Auto-Login** | Automatically sends `/login` command after spawning |
+| **Auto-Respawn** | Detects death and respawns automatically |
 
 ### Advanced Features
 
 | Feature | Description |
 |---------|-------------|
-| 🔁 **Setback Loop Detection** | Detects teleport loops and reconnects after 4 attempts |
-| 🔍 **SRV Record Lookup** | Automatically resolves `_minecraft._tcp` DNS records |
-| 📊 **Adaptive Chunk ACK** | Adjusts chunk acknowledgment rate based on network conditions |
-| 📝 **Log Rotation** | Automatic log file rotation at 256 KB |
-| 🤫 **Quiet Mode** | Suppress chat messages and AFK action logs |
-| ⏱️ **Timeout Detection** | Reconnects if no data received for 40-60 seconds |
+| **Setback Loop Detection** | Detects teleport loops and reconnects after 4 attempts |
+| **SRV Record Lookup** | Automatically resolves `_minecraft._tcp` DNS records |
+| **Adaptive Chunk ACK** | Adjusts chunk acknowledgment rate based on network conditions |
+| **Log Rotation** | Automatic log file rotation at 256 KB |
+| **Quiet Mode** | Suppress chat messages and AFK action logs |
+| **Timeout Detection** | Reconnects if no data received for 40-60 seconds |
 
-### What It Does
+### Capabilities
 
-- ✅ Connects to offline-mode servers
-- ✅ Maintains connection with keep-alive responses
-- ✅ Performs random AFK actions (jump, look around)
-- ✅ Confirms teleports and handles setbacks
-- ✅ Acknowledges chunk batches adaptively
-- ✅ Responds to pings and cookies
-- ✅ Handles resource pack requests
-- ✅ Logs chat messages (optional)
+<table>
+<tr>
+<th width="50%">What It Does</th>
+<th width="50%">What It Doesn't Do</th>
+</tr>
+<tr>
+<td>
 
-### What It Doesn't Do
+- Connects to offline-mode servers
+- Maintains connection with keep-alives
+- Performs random AFK actions
+- Confirms teleports and handles setbacks
+- Acknowledges chunk batches adaptively
+- Responds to pings and cookies
+- Handles resource pack requests
+- Logs chat messages (optional)
 
-- ❌ Microsoft/Mojang authentication (offline-mode only)
-- ❌ Walking, mining, building, or world interaction
-- ❌ Chat commands or responses
-- ❌ Inventory management
-- ❌ Entity interaction
+</td>
+<td>
+
+- Microsoft/Mojang authentication
+- Walking, mining, or building
+- Chat commands or responses
+- Inventory management
+- Entity interaction
+
+</td>
+</tr>
+</table>
 
 ---
 
-## 📋 Requirements
+## Requirements
 
 | Requirement | Details |
 |-------------|---------|
@@ -111,7 +151,7 @@ Minecraft AFK Bot is a minimalist solution for keeping your account online on of
 
 ---
 
-## 🚀 Quick Start
+## Quick Start
 
 ### 1. Clone the Repository
 
@@ -147,7 +187,7 @@ python bot.py
 
 You should see output like:
 
-```
+```text
 17:30:45 connecting your-server.com 25565 as YourUsername (26.3 / proto 777 / view 32)
 17:30:46 login ok, entering configuration
 17:30:47 entering play state
@@ -158,7 +198,7 @@ You should see output like:
 
 ---
 
-## ⚙️ Configuration
+## Configuration
 
 ### Essential Settings
 
@@ -227,33 +267,38 @@ For complete configuration documentation, see [docs/CONFIGURATION.md](docs/CONFI
 
 ---
 
-## 🎯 Supported Versions
+## Supported Versions
 
 | Minecraft Version | Protocol Number | Status |
 |-------------------|-----------------|--------|
-| 1.21.11 | 774 | ✅ Supported |
-| 26.1 | 775 | ✅ Supported |
-| 26.2 | 776 | ✅ Supported |
-| 26.3 | 777 | ✅ Supported |
+| 1.21.11 | 774 | Supported |
+| 26.1 | 775 | Supported |
+| 26.2 | 776 | Supported |
+| 26.3 | 777 | Supported |
 
 > **Note:** Packet IDs change between versions. The bot maintains separate lookup tables for each protocol version.
 
 ---
 
-## 🔧 How It Works
+## How It Works
 
 ### Connection Flow
 
-```
-┌─────────────┐     ┌─────────────┐     ┌─────────────┐     ┌─────────────┐
-│  TCP Socket │ ──▶ │    Login    │ ──▶ │    Config   │ ──▶ │    Play     │
-│   Connect   │     │    State    │     │    State    │     │    State    │
-└─────────────┘     └─────────────┘     └─────────────┘     └─────────────┘
-       │                   │                   │                   │
-       ▼                   ▼                   ▼                   ▼
-  Handshake           Offline UUID        Known Packs         Keep-Alive
-  Protocol Ver        Compression         Registry Data       AFK Actions
-  Server Addr         Login Success       Finish Config       Chunk ACK
+```mermaid
+flowchart LR
+    A[TCP Socket] --> B[Login State]
+    B --> C[Config State]
+    C --> D[Play State]
+
+    A --> A1[Handshake]
+    B --> B1[Offline UUID]
+    C --> C1[Known Packs]
+    D --> D1[Keep-Alive]
+
+    A1 --> A2[Protocol Version]
+    B1 --> B2[Compression]
+    C1 --> C2[Registry Data]
+    D1 --> D2[AFK Actions]
 ```
 
 ### Protocol Implementation
@@ -297,7 +342,7 @@ For technical details, see [docs/PROTOCOL.md](docs/PROTOCOL.md).
 
 ---
 
-## 📚 Documentation
+## Documentation
 
 | Document | Description |
 |----------|-------------|
@@ -312,7 +357,7 @@ For technical details, see [docs/PROTOCOL.md](docs/PROTOCOL.md).
 
 ---
 
-## 📝 Logging
+## Logging
 
 ### Log File
 
@@ -326,13 +371,13 @@ Logs are written to `afk.log` in the script directory.
 
 ### Log Format
 
-```
+```text
 HH:MM:SS message
 ```
 
 ### Example Output
 
-```
+```text
 17:30:45 connecting bagelsmp.com 25565 as AFKBot (26.3 / proto 777 / view 32)
 17:30:45 SRV -> mc.bagelsmp.com 25565
 17:30:46 login ok, entering configuration
@@ -356,7 +401,7 @@ Get-Content afk.log -Wait -Tail 20
 
 ---
 
-## 🖥️ Running as a Service
+## Running as a Service
 
 ### Linux (systemd)
 
@@ -413,7 +458,7 @@ docker run -d --name afk-bot --restart unless-stopped minecraft-afk-bot
 
 ---
 
-## 🔍 Troubleshooting
+## Troubleshooting
 
 ### Common Issues
 
@@ -429,7 +474,7 @@ For detailed troubleshooting, see [docs/TROUBLESHOOTING.md](docs/TROUBLESHOOTING
 
 ---
 
-## ❓ FAQ
+## FAQ
 
 **Q: Does this work with Microsoft accounts?**
 A: No, only offline-mode servers (`online-mode=false`).
@@ -450,7 +495,7 @@ For more questions, see [docs/FAQ.md](docs/FAQ.md).
 
 ---
 
-## 🤝 Contributing
+## Contributing
 
 Contributions are welcome! Please read [CONTRIBUTING.md](CONTRIBUTING.md) first.
 
@@ -471,7 +516,7 @@ Contributions are welcome! Please read [CONTRIBUTING.md](CONTRIBUTING.md) first.
 
 ---
 
-## 🔒 Security
+## Security
 
 ### Reporting Vulnerabilities
 
@@ -488,7 +533,7 @@ See [SECURITY.md](SECURITY.md) for details.
 
 ---
 
-## ⚠️ Disclaimer
+## Disclaimer
 
 This bot is designed for **offline-mode servers only**. It does not support Microsoft/Mojang authentication.
 
@@ -499,27 +544,17 @@ This bot is designed for **offline-mode servers only**. It does not support Micr
 
 ---
 
-## 📄 License
+## License
 
 This project is licensed under the **MIT License** — see [LICENSE](LICENSE) for details.
-
-```
-MIT License
-
-Copyright (c) 2026 zyqelith
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction...
-```
 
 ---
 
 <div align="center">
 
-**Made with ❤️ by [zyqelith](https://github.com/zyqelith)**
+**Made by [zyqelith](https://github.com/zyqelith)**
 
-⭐ Star this repo if you find it useful!
+If you find this useful, consider giving it a star!
 
 [Report Bug](https://github.com/zyqelith/minecraft-afk-bot/issues/new?template=bug_report.yml) • [Request Feature](https://github.com/zyqelith/minecraft-afk-bot/issues/new?template=feature_request.yml) • [Ask Question](https://github.com/zyqelith/minecraft-afk-bot/issues/new?template=question.yml)
 
