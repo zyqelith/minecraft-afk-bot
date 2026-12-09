@@ -1,6 +1,18 @@
 # Minecraft AFK Bot
 
+[![Python Check](https://github.com/zyqelith/minecraft-afk-bot/actions/workflows/python-check.yml/badge.svg)](https://github.com/zyqelith/minecraft-afk-bot/actions/workflows/python-check.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
+[![Zero Dependencies](https://img.shields.io/badge/dependencies-zero-brightgreen.svg)](https://github.com/zyqelith/minecraft-afk-bot)
+
 A lightweight, zero-dependency Python bot that keeps your Minecraft account online and active on offline-mode servers. Built with raw socket programming — no external libraries required.
+
+## Documentation
+
+- [Configuration Guide](docs/CONFIGURATION.md) — All settings explained
+- [Protocol Implementation](docs/PROTOCOL.md) — Technical details
+- [Troubleshooting](docs/TROUBLESHOOTING.md) — Common issues and solutions
+- [FAQ](docs/FAQ.md) — Frequently asked questions
 
 ## Features
 
