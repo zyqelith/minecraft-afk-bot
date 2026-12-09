@@ -2,7 +2,7 @@
 
 <p>
   <img src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/python.svg" width="64" height="64" alt="Python">
-  <img src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/minecraft.svg" width="64" height="64" alt="Minecraft">
+  <img src="https://img.shields.io/badge/Minecraft-AFK%20Bot-green?style=for-the-badge" width="64" alt="Minecraft">
 </p>
 
 # Minecraft AFK Bot
